@@ -1,0 +1,129 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: radial-gradient(circle at top, #1a1a2e, #0f0f1f);
+  color: white;
+}
+
+.game-container {
+  background: rgba(15, 15, 30, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.6);
+}
+
+h1 {
+  font-size: 2rem;
+  color: #4facfe;
+  text-shadow: 0 0 15px #4facfe;
+  margin-bottom: 20px;
+}
+
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.score-box {
+  background: rgba(40, 40, 70, 0.8);
+  padding: 15px;
+  border-radius: 10px;
+  width: 100px;
+  font-weight: bold;
+}
+
+.score-box span {
+  font-size: 1.8rem;
+  display: block;
+  margin-top: 5px;
+  color: #ffdd57;
+}
+
+.vs {
+  margin: 0 15px;
+  font-size: 1.4rem;
+  color: #ff4b5c;
+  font-weight: bold;
+}
+
+#round {
+  margin: 15px 0;
+  font-size: 1rem;
+  color: #bbb;
+}
+
+.choices {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.choice {
+  background: #2a2a4a;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.choice:hover {
+  background: #4facfe;
+  transform: scale(1.1);
+  box-shadow: 0px 0px 15px #4facfe;
+}
+
+.result-display {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.picked {
+  background: #1f1f36;
+  padding: 15px;
+  border-radius: 12px;
+  width: 130px;
+}
+
+.picked span {
+  display: block;
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: #ffdd57;
+}
+
+#message {
+  font-size: 1.2rem;
+  margin: 20px 0;
+  color: #4facfe;
+  font-weight: bold;
+}
+
+#reset-btn {
+  background: linear-gradient(to right, #ff4b5c, #ffdd57);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#reset-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 0px 15px rgba(255,255,255,0.6);
+}
